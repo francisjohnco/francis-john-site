@@ -1,13 +1,18 @@
 [build]
   publish = "."
   functions = "netlify/functions"
+  edge_functions = "netlify/edge-functions"
 
+# The dashboard talks to this. It must be matched before the catch-all below.
 [[redirects]]
   from = "/api/*"
   to = "/.netlify/functions/:splat"
   status = 200
   force = true
 
+# Everything else is handled by the single page.
+# NOTE: the meta edge function runs BEFORE this rewrite and injects per-page
+# <title>/description/canonical, so each route serves distinct, indexable HTML.
 [[redirects]]
   from = "/*"
   to = "/index.html"
@@ -19,3 +24,14 @@
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    Cache-Control = "no-store"

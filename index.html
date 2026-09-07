@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Francis John — Marketing Growth Strategist</title>
+<title>Local SEO & Google Business Profile Help — Sioux Falls | Francis John</title>
 <meta name="description" content="Francis John designs websites and local search systems that turn searches into booked work. Sioux Falls, South Dakota. Available for contract and in-house roles.">
 <link rel="canonical" href="https://francisjohn.co/">
 <meta property="og:site_name" content="Francis John">
@@ -915,6 +915,11 @@ table.list td .mv-group{display:flex}
   .rev-home .readout{margin-top:12px}
 }
 /* engine instrument visual — fills the right column */
+.rev-home .hero-photo-slot{position:relative;width:100%;max-width:440px;margin:0 auto;aspect-ratio:4/5;border-radius:18px;background:linear-gradient(160deg,var(--porcelain),#fff);border:2px dashed var(--hpline-2);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.rev-home .hps-inner{position:absolute;top:26px;left:0;right:0;text-align:center;z-index:3}
+.rev-home .hps-label{display:block;font-family:var(--hpdisplay);font-size:22px;font-weight:500;color:var(--slate)}
+.rev-home .hps-sub{display:block;font-family:var(--hpbody);font-size:13px;color:var(--slate);margin-top:4px;opacity:.7}
+.rev-home .hps-gauge{position:absolute;bottom:-40px;left:50%;transform:translateX(-50%);width:110%;max-width:none;opacity:.5}
 .rev-home .hero-visual{width:100%;max-width:470px;z-index:1;pointer-events:none;opacity:0;animation:hpFade 1s ease .5s forwards}
 .rev-home .he-svg{width:100%;height:auto;display:block}
 .rev-home .he-sweep{transform-origin:220px 220px;animation:heSweep 8s linear infinite}
@@ -1081,6 +1086,11 @@ table.list td .mv-group{display:flex}
 .rev-home .hero .hot-cursor{color:var(--brass);animation:heroBlink 1.1s steps(1) infinite;margin-left:1px}
 @keyframes heroBlink{50%{opacity:.15}}
 .rev-home .hero-sub{color:var(--slate)}
+.rev-home .hero-price{margin-top:24px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;opacity:0;animation:hpFade .8s ease .58s forwards}
+.rev-home .hp-strike{font-family:var(--hpdisplay);font-size:24px;color:var(--slate);text-decoration:line-through;opacity:.7}
+.rev-home .hp-now{font-family:var(--hpdisplay);font-size:40px;font-weight:600;color:var(--sea)}
+.rev-home .hp-note{font-family:var(--hpbody);font-size:14px;color:var(--slate)}
+@media(max-width:560px){.rev-home .hp-note{width:100%}}
 .rev-home .hero-sub b{font-weight:600}
 .rev-home .hw-vis{color:var(--sea)}.rev-home .hw-auth{color:var(--brass)}.rev-home .hw-rep{color:var(--clay)}.rev-home .hw-ret{color:var(--moss)}
 .rev-home .hero-eyebrow{color:var(--navy)}
@@ -1213,6 +1223,31 @@ table.list td .mv-group{display:flex}
 .rev-home .output{background:var(--panel);border-color:rgba(255,255,255,.12)}
 .rev-home .output .track{background:rgba(0,0,0,.3)}
 
+/* ===== THE ENGINE ROOM — tabs + engine cards ===== */
+.er-tabs{display:flex;gap:8px;margin:8px 0 36px;border-bottom:1px solid var(--line)}
+.er-tab{font-family:var(--body);font-size:16px;font-weight:600;color:var(--slate);background:none;border:none;border-bottom:3px solid transparent;padding:12px 20px;cursor:pointer;margin-bottom:-1px;transition:color .2s,border-color .2s}
+.er-tab:hover{color:var(--ink)}
+.er-tab.on{color:var(--navy);border-bottom-color:var(--sea)}
+.er-panel{display:none}
+.er-panel.on{display:block;animation:erFade .4s ease}
+@keyframes erFade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.erg-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:28px}
+@media(max-width:760px){.erg-grid{grid-template-columns:1fr}}
+.erg{--c:var(--sea);display:block;padding:28px 30px;background:var(--white);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:0 var(--r) var(--r) 0;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.erg[data-c="vis"]{--c:var(--sea)}.erg[data-c="auth"]{--c:var(--brass)}.erg[data-c="rep"]{--c:var(--clay)}.erg[data-c="ret"]{--c:var(--moss)}
+.erg:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(14,36,54,.10)}
+.erg *{text-decoration:none}
+.erg-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.erg-head{display:flex;align-items:center;gap:12px}
+.erg-icon{display:flex;flex:none}
+.erg-name{font-family:var(--display);font-weight:600;font-size:26px;color:var(--ink);letter-spacing:-.01em}
+.erg-go{font-family:var(--body);font-size:13px;font-weight:600;color:var(--c)}
+.erg-line{font-family:var(--body);font-size:14px;font-weight:600;color:var(--c);margin:6px 0 12px}
+.erg p{font-family:var(--body);font-size:15px;color:var(--slate);line-height:1.55;margin:0}
+.er-note{font-family:var(--body);font-size:15px;color:var(--slate);padding:18px 22px;background:var(--sea-soft);border-radius:var(--r)}
+.er-note a{color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid var(--navy)}
+.er-note a:hover{color:var(--sea);border-color:var(--sea)}
+
 /* ===== MARKETPLACE PAGE ===== */
 .mp{max-width:1080px;margin:0 auto;padding:0 var(--pad)}
 .mp-hero{padding:20px 0 44px;border-bottom:1px solid var(--line);margin-bottom:48px}
@@ -1316,12 +1351,10 @@ table.list td .mv-group{display:flex}
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Primary">
       <a href="/" data-link>Home</a>
-      <a href="/marketplace" data-link>Marketplace</a>
-      <a href="/services" data-link>Services</a>
+      <a href="/marketplace" data-link>The Engine Room</a>
       <a href="/journal" data-link>Journal</a>
-      <a href="/resume" data-link>Résumé</a>
       <a href="/contact" data-link>Contact</a>
-      <a href="/admin" data-link class="nav-cta">Dashboard</a>
+      <a href="/services" data-link class="nav-cta">Get the diagnostic</a>
     </nav>
   </div>
 </header>
@@ -1369,7 +1402,7 @@ table.list td .mv-group{display:flex}
     "gaId": "",
     "passcode": "sajmedia",
     "footerNote": "Built and maintained in Sioux Falls, South Dakota.",
-    "contentVersion": 50
+    "contentVersion": 53
   },
   "profile": {
     "name": "Francis John",
@@ -3479,6 +3512,15 @@ var GSC = (function(){
   }
 
   document.addEventListener('click', function(e){
+    const tab = e.target.closest && e.target.closest('[data-ertab]');
+    if(tab){
+      const which = tab.getAttribute('data-ertab');
+      document.querySelectorAll('.er-tab').forEach(function(t){ t.classList.toggle('on', t.getAttribute('data-ertab')===which); });
+      document.querySelectorAll('.er-panel').forEach(function(pn){ pn.classList.toggle('on', pn.getAttribute('data-erpanel')===which); });
+    }
+  });
+
+  document.addEventListener('click', function(e){
     var b=e.target.closest && e.target.closest('[data-gsc="disconnect"]');
     if(b){ e.preventDefault(); api('disconnect').then(function(){ init(); }); }
   });
@@ -3542,6 +3584,16 @@ function engStage(n,name,promise,desc,hue){
   + '</div>';
 }
 
+function engineIcon(hue){
+  // small arc-gauge icon matching the hero engine, colored per engine
+  const col={vis:'#2E7286',auth:'#B8873B',rep:'#A85A52',ret:'#4A6B5B'}[hue]||'#2E7286';
+  return '<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">'
+    + '<circle cx="20" cy="20" r="15" stroke="rgba(14,36,54,.12)" stroke-width="2"/>'
+    + '<path d="M20 5 a15 15 0 0 1 13 7.5" stroke="'+col+'" stroke-width="3" stroke-linecap="round"/>'
+    + '<line x1="20" y1="20" x2="28" y2="13" stroke="#1B3A54" stroke-width="2" stroke-linecap="round"/>'
+    + '<circle cx="20" cy="20" r="3" fill="'+col+'"/>'
+    + '</svg>';
+}
 function heroEngineArt(){
   // A refined engine instrument: a central core with four orbiting cylinder
   // indicators (visibility/authority/reputation/retention), in brand colors.
@@ -3631,31 +3683,30 @@ V.homepage = function(){
     + '<div class="hero-ribbon" aria-hidden="true"><span class="hr-band hr-1"></span><span class="hr-band hr-2"></span><span class="hr-band hr-3"></span><span class="hr-band hr-4"></span></div>'
     + '<div class="hero-inner">'
       + '<div class="hero-col-l">'
-        + '<div class="eyebrow hero-eyebrow">Local SEO &amp; Google Business Profile help in Sioux Falls</div>'
+        + '<div class="eyebrow hero-eyebrow">Revenue recovery for local business \u00b7 powered by RevenueIQ</div>'
         + '<h1>'
-          + '<span class="line l1"><span>Your growth</span></span>'
-          + '<span class="line l2"><span>shouldn\'t idle.</span></span>'
-          + '<span class="line l3"><span>I build the <span class="hot">engine<span class="hot-cursor">.</span></span></span></span>'
+          + '<span class="line l1"><span>Find the revenue</span></span>'
+          + '<span class="line l2"><span>you\'re leaking.</span></span>'
+          + '<span class="line l3"><span><span class="hot">Recover it<span class="hot-cursor">.</span></span></span></span>'
         + '</h1>'
-        + '<p class="hero-sub">Four systems — <b class="hw-vis">visibility</b>, <b class="hw-auth">authority</b>, <b class="hw-rep">reputation</b>, <b class="hw-ret">retention</b> — built, run and tuned for you. Not advice, not a dashboard you have to drive. A revenue engine that runs while you do the work you\'re good at.</p>'
+        + '<p class="hero-sub">Most local businesses lose thousands a month to one broken system \u2014 and spend on the wrong fix trying to solve it. The <b class="hw-auth">RevenueIQ diagnostic</b> scores your <b class="hw-vis">visibility</b>, <b class="hw-auth">authority</b>, <b class="hw-rep">reputation</b> and <b class="hw-ret">retention</b>, and shows you the exact leak \u2014 before you waste another dollar.</p>'
+        + '<div class="hero-price"><span class="hp-strike">$497</span><span class="hp-now">$297</span><span class="hp-note">right now \u2014 pay a couple hundred to stop losing thousands</span></div>'
         + '<div class="hero-actions">'
-          + '<a href="'+mail+'" class="btn btn-molten">Start the engine</a>'
-          + '<a href="#hpEngine" class="btn btn-ghost">See how it runs</a>'
+          + '<a href="/services" data-link class="btn btn-molten">Get my diagnostic \u2014 $297</a>'
+          + '<a href="#hpEngine" class="btn btn-ghost">See how it works</a>'
         + '</div>'
       + '</div>'
       + '<div class="hero-col-r">'
-        + '<div class="hero-visual" aria-hidden="true">' + heroEngineArt() + '</div>'
+        + '<div class="hero-photo-slot" title="Your photo goes here">'
+          + '<div class="hps-inner"><span class="hps-label">Your photo</span><span class="hps-sub">Send it and I\'ll place it here</span></div>'
+          + '<div class="hero-visual hps-gauge" aria-hidden="true">' + heroEngineArt() + '</div>'
+        + '</div>'
         + '<div class="readout" id="hpReadout">'
           + '<div class="rd-gauge"><span class="rd-needle" id="rdNeedle"></span><span class="rd-core"></span></div>'
           + '<div class="rd-data"><div class="lbl">Revenue recovered, live</div><div class="val" id="hpHeroCount">$18,420</div><div class="rpm"><span class="rpm-dot"></span>engine running</div></div>'
         + '</div>'
       + '</div>'
     + '</div>'
-  + '</section>'
-
-  + '<section class="sec">'
-    + '<div class="sec-eyebrow rv">The problem</div>'
-    + '<h2 class="big-statement rv">Most local businesses aren\'t losing to better competitors. <span class="dim">They\'re losing to more findable ones.</span></h2>'
   + '</section>'
 
   + '<section class="engine-sec" id="hpEngine">'
@@ -3934,8 +3985,8 @@ V.post = function(slug){
 V.marketplace = function(){
   const p = Store.data.profile;
   Head.set({
-    title: 'Marketplace — The Visibility Engines | Francis John',
-    description: 'The niche marketplaces I have built — holistic dentistry, upper cervical chiropractic, and local Sioux Falls. Ranked, trafficked, and cited by AI. My clients plug into visibility and authority that already exists, instead of building it from scratch.',
+    title: 'The Engine Room — Marketplaces & RevenueIQ Engines | Francis John',
+    description: 'The Engine Room: the niche marketplaces I have built and the four RevenueIQ engines — visibility, authority, reputation, retention — that recover revenue for local businesses.',
     path: '/marketplace'
   });
   const engines = [
@@ -3991,25 +4042,56 @@ V.marketplace = function(){
   }).join('');
   const mail = 'mailto:'+attr(p.email)+'?subject='+encodeURIComponent('Getting listed on a marketplace');
 
+  // RevenueIQ engines — each links out to its guide on the RevenueIQ site
+  const RIQ = 'https://revenueiq-dashboard.netlify.app/guides';
+  const riqEngines = [
+    {name:'Visibility', c:'vis', url:RIQ+'/engine-visibility', line:'You get found',
+     desc:'Showing up in Google Maps and the AI tools people now ask instead of Google. If you\u2019re not in the top 3, you\u2019re invisible to most local searchers.'},
+    {name:'Authority', c:'auth', url:RIQ+'/engine-authority', line:'You look the expert',
+     desc:'The signals that make you the established, trusted choice \u2014 content, citations, and off-page presence that turn searchers into callers.'},
+    {name:'Reputation', c:'rep', url:RIQ+'/engine-reputation', line:'You get chosen',
+     desc:'Your reviews are your close rate. Volume, velocity, and recency decide whether a search becomes a booked call \u2014 or goes to the competitor.'},
+    {name:'Retention', c:'ret', url:RIQ+'/engine-retention', line:'You keep them',
+     desc:'The most profitable job is the one you don\u2019t have to market for. Follow-up and referral systems turn every completed job into the next two.'}
+  ];
+  const engineCards = riqEngines.map(function(e){
+    return '<a class="erg rv" data-c="'+attr(e.c)+'" href="'+attr(e.url)+'" target="_blank" rel="noopener">'
+      + '<div class="erg-top"><div class="erg-head"><span class="erg-icon">'+engineIcon(e.c)+'</span><span class="erg-name">'+esc(e.name)+'</span></div><span class="erg-go">Read the guide \u2197</span></div>'
+      + '<div class="erg-line">'+esc(e.line)+'</div>'
+      + '<p>'+esc(e.desc)+'</p>'
+    + '</a>';
+  }).join('');
+
   return '<div class="mp">'
     + '<header class="mp-hero">'
-      + '<div class="sec-eyebrow">Marketplace</div>'
-      + '<h1>The Visibility Engines.</h1>'
-      + '<p class="mp-lede">I don\u2019t make clients build authority from scratch. I\u2019ve already built the marketplaces \u2014 niche destinations that already rank, already pull traffic, and are already built to be cited by Google and AI. When we work together, your business plugs into visibility and authority that exists on day one.</p>'
+      + '<div class="sec-eyebrow">The Engine Room</div>'
+      + '<h1>Where the revenue engine runs.</h1>'
+      + '<p class="mp-lede">Two things power revenue recovery: the four <b>RevenueIQ engines</b> that determine whether your phone rings, and the <b>marketplaces</b> I\u2019ve built that deliver the first two of them on day one. Here\u2019s both.</p>'
     + '</header>'
-    + '<section class="mp-why">'
-      + '<div class="mpw"><span class="mpw-n">01</span><h4>No waiting on SEO</h4><p>SEO normally takes months to pay off. A listing on a site that already ranks means visibility right away \u2014 leads can start before your own SEO has even warmed up.</p></div>'
-      + '<div class="mpw"><span class="mpw-n">02</span><h4>Authority you can\u2019t self-declare</h4><p>A relevant mention on a site Google already trusts is off-page authority \u2014 the kind that lifts your own local rankings and that you can\u2019t manufacture on your own website.</p></div>'
-      + '<div class="mpw"><span class="mpw-n">03</span><h4>AI surfaces you</h4><p>AI search judges a business by how it\u2019s mentioned across the web, not just your own site. Being featured on an authoritative niche marketplace is exactly the signal AI looks for \u2014 so it surfaces and cites you.</p></div>'
+    + '<div class="er-tabs" role="tablist">'
+      + '<button class="er-tab on" data-ertab="engines" role="tab">The 4 Engines</button>'
+      + '<button class="er-tab" data-ertab="marketplaces" role="tab">The Marketplaces</button>'
+    + '</div>'
+    // TAB 1: ENGINES
+    + '<section class="er-panel on" data-erpanel="engines">'
+      + '<div class="mp-h"><h2>The four revenue engines</h2><p>Every missed call has a source. These four systems decide whether you get found, chosen, and kept.</p></div>'
+      + '<div class="erg-grid">'+engineCards+'</div>'
+      + '<div class="er-note">Each links to its full guide on the RevenueIQ site. Want to know which of your engines is leaking? <a href="/services" data-link>Get the diagnostic \u2192</a></div>'
     + '</section>'
-    + '<section class="mp-engines">'
-      + '<div class="mp-h"><h2>The engines I\u2019ve built</h2><p>Built one by one \u2014 more on the way.</p></div>'
+    // TAB 2: MARKETPLACES
+    + '<section class="er-panel" data-erpanel="marketplaces">'
+      + '<div class="mp-h"><h2>The marketplaces I\u2019ve built</h2><p>Niche destinations that already rank and get cited \u2014 they deliver the Visibility and Authority engines on day one.</p></div>'
+      + '<div class="mp-why">'
+        + '<div class="mpw"><span class="mpw-n">01</span><h4>No waiting on SEO</h4><p>A listing on a site that already ranks means visibility right away \u2014 leads can start before your own SEO warms up.</p></div>'
+        + '<div class="mpw"><span class="mpw-n">02</span><h4>Authority you can\u2019t self-declare</h4><p>A relevant mention on a site Google already trusts lifts your own rankings \u2014 the kind you can\u2019t manufacture yourself.</p></div>'
+        + '<div class="mpw"><span class="mpw-n">03</span><h4>AI surfaces you</h4><p>AI judges a business by how it\u2019s mentioned across the web. A listing on an authoritative marketplace is exactly that signal.</p></div>'
+      + '</div>'
       + '<div class="mpe-grid">'+cards+'</div>'
     + '</section>'
     + '<section class="mp-cta">'
-      + '<h2>Want your business inside one of these?</h2>'
-      + '<p>If you\u2019re a home service business, a holistic dental practice, or an upper cervical office, there\u2019s an engine here already running for your market.</p>'
-      + '<a class="btn btn-molten" href="'+mail+'">Get listed \u2014 start the conversation</a>'
+      + '<h2>Want your business inside the engine?</h2>'
+      + '<p>Start with the diagnostic \u2014 find which engine is leaking \u2014 or get listed on the marketplace built for your market.</p>'
+      + '<a class="btn btn-molten" href="/services" data-link>Get the diagnostic \u2014 $297</a>'
     + '</section>'
   + '</div>' + band();
 };
@@ -5490,7 +5572,7 @@ function footerHtml(){
   return '<div class="wrap">'
     + '<span class="small">© '+y+' '+esc(d.profile.name)+'. '+esc(d.meta.footerNote)+'</span>'
     + '<span style="display:flex;gap:22px;flex-wrap:wrap">'
-      + '<a href="/" data-link>Home</a><a href="/marketplace" data-link>Marketplace</a><a href="/services" data-link>Services</a>'
+      + '<a href="/" data-link>Home</a><a href="/marketplace" data-link>The Engine Room</a><a href="/services" data-link>Diagnostic</a>'
       + '<a href="/journal" data-link>Journal</a><a href="/resume" data-link>Résumé</a><a href="/contact" data-link>Contact</a>'
       + '<a href="mailto:'+attr(d.profile.email)+'">Email</a>'
       + '<a href="/admin" data-link>Dashboard</a>'
