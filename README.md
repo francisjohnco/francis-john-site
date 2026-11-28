@@ -53,3 +53,17 @@ The hidden `<form name="contact">` near the top of `index.html` is what Netlify'
 **Save as PDF** on the profile page builds a two-column résumé laid out for paper — navy header, skills and education left, profile and experience right. It reads current content, so it is never stale.
 
 In the print dialog, untick *Headers and footers*. If the navy header prints white, tick *Background graphics*.
+
+
+## Search engines and prerendering
+
+The site draws every page with JavaScript, so `index.html` alone ships an empty page. `scripts/prerender.py` loads each route in a browser and saves a static copy (`/services/index.html`, `/journal/<post>/index.html` and so on) with the real content, title, description, canonical and schema already in the HTML, then rebuilds `sitemap.xml`. Visitors still get the normal interactive site.
+
+Run it after any content change or publish, then commit and push:
+
+```
+pip install playwright && playwright install chromium   # once
+python3 scripts/prerender.py
+```
+
+The domain is pinned to `https://francisjohn.co` in `render()`, so a stale saved copy of the content can no longer point canonical tags at another site.
