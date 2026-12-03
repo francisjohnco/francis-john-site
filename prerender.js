@@ -64,7 +64,7 @@ function metaForPath(path, data) {
   const routeMeta = {
     journal:  { title: 'Journal — ' + suffix, description: 'Notes on local search, Google Business Profile, and getting found.' },
     marketplace: { title: 'Marketplace — The Visibility Engines | ' + suffix, description: 'The niche marketplaces I have built — ranked, trafficked, and cited by AI. Clients plug into visibility and authority that already exists.' },
-    services: { title: 'The $500 Local Visibility Diagnostic — ' + suffix, description: 'A paid diagnostic that finds exactly where your local business is losing customers, with the fixes in priority order.' },
+    services: { title: 'The $249 Local Visibility Diagnostic — ' + suffix, description: 'A paid diagnostic that finds exactly where your local business is losing customers, with the fixes in priority order.' },
     systems:  { title: 'Systems — ' + suffix, description: 'The systems I build and run: visibility, reputation, and local discovery.' },
     contact:  { title: 'Contact — ' + suffix, description: 'Tell me your market and town. I will show you where you are losing customers.' },
     resume:   { title: 'Résumé — ' + suffix, description: 'Capabilities, roles and education.' },
