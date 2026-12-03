@@ -20,7 +20,7 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 DOMAIN = 'https://francisjohn.co'
 PORT = 8931
-SRC = open(os.path.join(ROOT, 'index.html'), encoding='utf8').read()
+SRC = open(os.path.join(ROOT, 'app.html'), encoding='utf8').read()  # the app shell; index.html is now the static homepage
 # Always rebuild the template from the current index.html (which may already be prerendered
 # or freshly published from the dashboard): blank the rendered <main> and footer so the
 # newest seed content is what gets rendered.
@@ -95,7 +95,10 @@ with sync_playwright() as p:
         ok = bool(canon) and ('href="%s"' % want) in canon[0] and text_len > 200 and not errs
         if not ok: problems.append((r, text_len, canon[:1], errs[:1]))
         html = build(SRC, head['title'], head['tags'], main_html, foot_html)
-        dest = os.path.join(ROOT, 'index.html') if r == '/' else os.path.join(ROOT, r.lstrip('/'), 'index.html')
+        if r == '/':
+            pg.close()
+            continue  # the homepage is a hand-built static page now, never overwrite it
+        dest = os.path.join(ROOT, r.lstrip('/'), 'index.html')
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         open(dest, 'w', encoding='utf8').write(html)
         done.append((r, text_len, head['title']))

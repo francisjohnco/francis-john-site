@@ -14,7 +14,7 @@
 # <title>/description/canonical, so each route serves distinct, indexable HTML.
 [[redirects]]
   from = "/*"
-  to = "/index.html"
+  to = "/app.html"
   status = 200
 
 [[headers]]
@@ -26,7 +26,7 @@
     Permissions-Policy = "geolocation=(), microphone=(), camera=()"
 
 [[headers]]
-  for = "/index.html"
+  for = "/app.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
